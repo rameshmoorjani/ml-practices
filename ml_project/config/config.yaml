@@ -1,0 +1,46 @@
+# ML Practices Project Configuration
+
+# Polynomial Regression Settings
+polynomial_regression:
+  initial_degree: 4
+  max_degree: 8
+  test_size: 0.33
+  cv_size: 0.50
+  seed: 42
+
+# Neural Network Settings
+neural_network:
+  complex_model:
+    layers: [120, 40]
+    activation: relu
+    learning_rate: 0.01
+    epochs: 300
+    batch_size: 32
+  
+  simple_model:
+    layers: [6]
+    activation: relu
+    learning_rate: 0.01
+    epochs: 300
+    batch_size: 32
+  
+  regularization:
+    test_lambdas: [0.0, 0.001, 0.01, 0.05, 0.1, 0.2]
+    best_lambda: 0.1
+    learning_rate: 0.01
+    epochs: 300
+    batch_size: 32
+
+# Dataset Settings
+dataset:
+  polynomial_samples: 40
+  classification_samples: 300
+  num_classes: 6
+  seed: 100
+
+# Output Settings
+output:
+  save_plots: true
+  save_metrics: true
+  plot_format: png
+  output_dir: ./output

@@ -1,0 +1,10 @@
+{
+  "section": "Polynomial Regression",
+  "timestamp": "2026-03-28T13:10:04.892238",
+  "metrics": {
+    "optimal_degree": 1,
+    "optimal_lambda": 10.0,
+    "min_cv_error": 4.517583399185979,
+    "train_test_gap": -13.485088997230061
+  }
+}

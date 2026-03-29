@@ -1,0 +1,53 @@
+{
+  "section": "Neural Networks",
+  "timestamp": "2026-03-28T13:12:02.429868",
+  "metrics": {
+    "model_comparison": {
+      "Complex": {
+        "train_error": 0.08,
+        "cv_error": 0.36666666666666664,
+        "test_error": 0.3,
+        "overfitting_gap": 0.2866666666666666
+      },
+      "Simple": {
+        "train_error": 0.2733333333333333,
+        "cv_error": 0.2916666666666667,
+        "test_error": 0.26666666666666666,
+        "overfitting_gap": 0.018333333333333368
+      },
+      "Regularized (\u03bb=0.1)": {
+        "train_error": 0.26,
+        "cv_error": 0.3416666666666667,
+        "test_error": 0.26666666666666666,
+        "overfitting_gap": 0.08166666666666667
+      }
+    },
+    "regularization_tuning": {
+      "lambdas": [
+        0.0,
+        0.001,
+        0.01,
+        0.05,
+        0.1,
+        0.2
+      ],
+      "train_errors": [
+        0.09333333333333334,
+        0.16666666666666666,
+        0.24666666666666667,
+        0.28,
+        0.28,
+        0.26666666666666666
+      ],
+      "cv_errors": [
+        0.4,
+        0.39166666666666666,
+        0.3,
+        0.3,
+        0.3416666666666667,
+        0.3333333333333333
+      ],
+      "optimal_lambda": 0.01
+    }
+  }
+}
